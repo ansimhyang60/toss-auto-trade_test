@@ -1,0 +1,18 @@
+# Environments
+.env
+.env.*
+!.env.example
+*.enc
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env_python/
+
+# IDEs
+.vscode/
+.idea/
